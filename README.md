@@ -52,6 +52,10 @@ Sou estudante de Ciência da Computação e apaixonado por tecnologia, programa�
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="55" height="55"/>
 </a>
 
+<a href="https://www.php.net/" target="_blank">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="55" height="55"/>
+</a>
+
 </p>
 
 ---
